@@ -1,4 +1,4 @@
-# 📚 CYSE1008 — Cybersecurity Fundamentals Lab Notes
+# 📚 Cybersecurity Fundamentals Lab Notes
 
 A structured collection of lab documentation and study notes from CYSE1008 (Introduction to Cybersecurity). This repository covers foundational concepts including the CIA Triad, security principles, and networking basics.
 
