@@ -7,7 +7,7 @@ A structured collection of lab documentation and study notes from CYSE1008 (Intr
 ## 📁 Repository Structure
 
 ```
-cyse1008-lab-project/
+cyberlabs/
 ├── README.md                          # This file
 ├── lab-01-cia-triad/
 │   ├── README.md                      # Lab overview
