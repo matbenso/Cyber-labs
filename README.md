@@ -28,6 +28,19 @@ cyberlabs/
 
 ---
 
+## Technologies Used
+- Linux
+- Networking tools (ping, traceroute, nslookup)
+- Markdown documentation
+
+## How to Use
+Browse each lab folder for detailed notes and examples.
+
+## What I Learned
+- Fundamentals of cybersecurity principles
+- Networking basics (TCP/IP, DNS, HTTP)
+- Importance of CIA triad in real-world systems
+
 ## 🎯 Course Goals
 
 - Understand core cybersecurity principles
